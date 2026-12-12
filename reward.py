@@ -36,8 +36,13 @@ def progress_reward(completions, answer, **kwargs):
             out.append(0.5 if work and ints and int(ints[-1]) == a else 0.0)
     return out
 
-def messages(expression):
-    return [{'role':'user','content':f'Calculate {expression}. Use standard order of operations. Show brief working if helpful. End with a separate line FINAL: followed by the integer answer. For example: FINAL: 42'}]
+DECOMPOSE = ' Multiply two-digit numbers in parts (tens and ones), then add the parts.'
+
+# def messages(expression):
+#     return [{'role':'user','content':f'Calculate {expression}. Use standard order of operations. Show brief working if helpful. End with a separate line FINAL: followed by the integer answer. For example: FINAL: 42'}]
+def messages(expression, decompose=False):
+    extra = DECOMPOSE if decompose else ''
+    return [{'role':'user','content':f'Calculate {expression}. Use standard order of operations. Show brief working if helpful.{extra} End with a separate line FINAL: followed by the integer answer. For example: FINAL: 42'}]
 
 if __name__=='__main__':
     assert parse_answer('Working: 5 + 2 = 7\nFINAL: 7') == 7
