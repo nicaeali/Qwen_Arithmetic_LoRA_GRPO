@@ -40,9 +40,13 @@ def train(a):
     n=sum(p.numel() for p in model.parameters() if p.requires_grad)
     print(f'Trainable parameters: {n:,}'); assert 0<n<=CAP
     with open(a.data,newline='') as f: rows=list(csv.DictReader(f))
+    all_rows=rows
     # Data filtering (train.csv only): keep the two-operation rows a+b*c, a*b-c, (a-b)*c.
     if a.multiop_only: rows=[r for r in rows if len(re.findall(r'[-+*]',r['expression']))>=2]; print(f'Training rows: {len(rows)}')
     if a.difficulty: rows=[r for r in rows if r['difficulty'] in a.difficulty.split(',')]; print(f'Training rows ({a.difficulty}): {len(rows)}')
+    if a.easy_rows:
+        import random
+        rows=rows+random.Random(a.seed).sample([r for r in all_rows if r['difficulty']=='easy'],a.easy_rows); print(f'Training rows (+{a.easy_rows} easy): {len(rows)}')
     ds=Dataset.from_list([{'prompt':messages(r['expression']),'answer':int(r['answer'])} for r in rows])
     # 8 completions per prompt; 4 completions per forward/backward microbatch; 2 prompts (16 completions) per step.
     cfg=GRPOConfig(output_dir=str(a.output),max_steps=a.steps if a.steps>0 else -1,num_train_epochs=a.epochs,per_device_train_batch_size=4,gradient_accumulation_steps=4,num_generations=8,max_prompt_length=128,max_completion_length=128,learning_rate=a.lr,lr_scheduler_type='cosine',warmup_ratio=0.03,temperature=1.1,top_p=1.0,top_k=None,beta=0.02,loss_type='dr_grpo',num_iterations=1,fp16=not bf16,bf16=bf16,gradient_checkpointing=True,gradient_checkpointing_kwargs={'use_reentrant':False},use_vllm=False,logging_steps=5,save_strategy='steps',save_steps=100,save_total_limit=2,report_to='none',remove_unused_columns=False,seed=a.seed)
@@ -90,6 +94,6 @@ def predict(a):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(); sub=p.add_subparsers(dest='mode',required=True)
-    t=sub.add_parser('train'); t.add_argument('--data',type=Path,default=Path('train.csv')); t.add_argument('--output',type=Path,default=Path('run')); t.add_argument('--steps',type=int,default=0); t.add_argument('--epochs',type=float,default=3); t.add_argument('--rank',type=int,default=7); t.add_argument('--targets',default='q_proj,k_proj,v_proj,o_proj'); t.add_argument('--lr',type=float,default=3e-5); t.add_argument('--reward',default='progress',choices=['progress','starter']); t.add_argument('--multiop-only',action='store_true'); t.add_argument('--resume',action='store_true'); t.add_argument('--seed',type=int,default=42); t.add_argument('--difficulty',default=''); t.add_argument('--init-adapter',type=Path)
+    t=sub.add_parser('train'); t.add_argument('--data',type=Path,default=Path('train.csv')); t.add_argument('--output',type=Path,default=Path('run')); t.add_argument('--steps',type=int,default=0); t.add_argument('--epochs',type=float,default=3); t.add_argument('--rank',type=int,default=7); t.add_argument('--targets',default='q_proj,k_proj,v_proj,o_proj'); t.add_argument('--lr',type=float,default=3e-5); t.add_argument('--reward',default='progress',choices=['progress','starter']); t.add_argument('--multiop-only',action='store_true'); t.add_argument('--resume',action='store_true'); t.add_argument('--seed',type=int,default=42); t.add_argument('--difficulty',default=''); t.add_argument('--init-adapter',type=Path); t.add_argument('--easy-rows',type=int,default=0)
     e=sub.add_parser('predict'); e.add_argument('--data',type=Path,default=Path('validation.csv')); e.add_argument('--adapter',type=Path); e.add_argument('--output',type=Path,default=Path('predictions.csv')); e.add_argument('--batch',type=int,default=16); e.add_argument('--limit',type=int,default=0)
     a=p.parse_args(); (train if a.mode=='train' else predict)(a)
