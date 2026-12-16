@@ -1,0 +1,26 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 10101.762001645,
+  "peak_allocated_gib": 1.8725204467773438,
+  "gpu": "Tesla T4",
+  "steps": 1575,
+  "seed": 42,
+  "config": {
+    "mode": "train",
+    "data": "train.csv",
+    "output": "/content/drive/MyDrive/dl2_v2/06_easy_mix_final/run",
+    "steps": "0",
+    "epochs": "3.0",
+    "rank": "7",
+    "targets": "q_proj,k_proj,v_proj,o_proj",
+    "lr": "3e-05",
+    "reward": "progress",
+    "multiop_only": "True",
+    "resume": "False",
+    "seed": "42",
+    "difficulty": "",
+    "init_adapter": "None",
+    "easy_rows": "150",
+    "decompose": "False"
+  }
+}

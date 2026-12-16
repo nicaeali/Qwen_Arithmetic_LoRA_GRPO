@@ -1,0 +1,300 @@
+{"id": "validation_0000", "completion": "69 - 41 = 28\n\nFINAL: 28", "prediction": 28}
+{"id": "validation_0001", "completion": "17 * 9 = 153\n\nFINAL: 153", "prediction": 153}
+{"id": "validation_0002", "completion": "79 - 78 = 1\n\nFINAL: 1", "prediction": 1}
+{"id": "validation_0003", "completion": "First, we perform the multiplication:\n66 * 78 = 5148\n\nThen subtract 26 from the result:\n5148 - 26 = 5122\n\nSo the final calculation is:\n5122\n\nFINAL: 5122", "prediction": 5122}
+{"id": "validation_0004", "completion": "First, we perform the multiplication operation:\n8 * 9 = 72\n\nThen, we add this result to 50:\n50 + 72 = 122\n\nFINAL: 122", "prediction": 122}
+{"id": "validation_0005", "completion": "31 + 89 = 120\n\nFINAL: 120", "prediction": 120}
+{"id": "validation_0006", "completion": "First, we calculate inside the parentheses:\n(75 - 23) = 52\n\nThen multiply the result by 7:\n52 * 7 = 364\n\nFINAL: 364", "prediction": 364}
+{"id": "validation_0007", "completion": "25 + 47 = 72\n\nFINAL: 72", "prediction": 72}
+{"id": "validation_0008", "completion": "22 + 45 = 67\n\nFINAL: 67", "prediction": 67}
+{"id": "validation_0009", "completion": "First, we perform the multiplication:\n39 * 64 = 2576\n\nThen subtract 29 from the result:\n2576 - 29 = 2547\n\nSo the final calculation is:\n2547\n\nFINAL: 2547", "prediction": 2547}
+{"id": "validation_0010", "completion": "42 * 7 = 294\n\nFINAL: 294", "prediction": 294}
+{"id": "validation_0011", "completion": "First, perform the multiplication operation:\n5 * 7 = 35\n\nThen, add the result to 86:\n86 + 35 = 121\n\nFINAL: 121", "prediction": 121}
+{"id": "validation_0012", "completion": "To calculate 24 * 3:\n1. First, perform the multiplication operation: 24 * 3 = 72.\nFINAL: 72", "prediction": 72}
+{"id": "validation_0013", "completion": "First, we perform the multiplication operation:\n2 * 4 = 8\n\nThen, we add this result to 49:\n49 + 8 = 57\n\nFINAL: 57", "prediction": 57}
+{"id": "validation_0014", "completion": "First, we calculate inside the parentheses:\n99 - 42 = 57\n\nNext, we multiply the result by 8:\n57 * 8 = 456\n\nSo, the final calculation is:\n(99 - 42) * 8 = 57 * 8 = 456\n\nFINAL: 456", "prediction": 456}
+{"id": "validation_0015", "completion": "To calculate 45 * 2:\n1. First, perform the multiplication operation: 45 * 2 = 90.\nFINAL: 90", "prediction": 90}
+{"id": "validation_0016", "completion": "15 * 8 = 120\n\nFINAL: 120", "prediction": 120}
+{"id": "validation_0017", "completion": "46 + 83 = 129\n\nFINAL: 129", "prediction": 129}
+{"id": "validation_0018", "completion": "First, we calculate inside the parentheses:\n(75 - 57) = 18\n\nThen multiply the result by 5:\n18 * 5 = 90\n\nFINAL: 90", "prediction": 90}
+{"id": "validation_0019", "completion": "First, we perform the multiplication:\n3 * 6 = 18\n\nThen, we add 73 to the result:\n73 + 18 = 91\n\nFINAL: 91", "prediction": 91}
+{"id": "validation_0020", "completion": "First, we perform the multiplication:\n72 * 85 = 6120\n\nThen subtract 44 from the result:\n6120 - 44 = 6076\n\nSo the final calculation is:\n6076\n\nFINAL: 6076", "prediction": 6076}
+{"id": "validation_0021", "completion": "First, we calculate inside the parentheses:\n89 - 18 = 71\n\nNext, we multiply the result by 6:\n71 * 6 = 426\n\nSo, the final result is 426.\n\nFINAL: 426", "prediction": 426}
+{"id": "validation_0022", "completion": "85 + 94 = 179\n\nFINAL: 179", "prediction": 179}
+{"id": "validation_0023", "completion": "84 - 13 = 71\n\nFINAL: 71", "prediction": 71}
+{"id": "validation_0024", "completion": "First, we calculate inside the parentheses:\n(65 - 19) = 46\n\nThen multiply the result by 9:\n46 * 9 = 414\n\nFINAL: 414", "prediction": 414}
+{"id": "validation_0025", "completion": "First, perform the multiplication operation:\n5 * 6 = 30\n\nThen, add the result to 22:\n22 + 30 = 52\n\nFINAL: 52", "prediction": 52}
+{"id": "validation_0026", "completion": "39 + 65 = 104\n\nFINAL: 104", "prediction": 104}
+{"id": "validation_0027", "completion": "First, we calculate inside the parentheses:\n(65 - 33) = 32\n\nThen multiply the result by 5:\n32 * 5 = 160\n\nFINAL: 160", "prediction": 160}
+{"id": "validation_0028", "completion": "To calculate 92 * 3:\n1. First, perform the multiplication: 92 * 3 = 276.\nFINAL: 276", "prediction": 276}
+{"id": "validation_0029", "completion": "First, we perform the multiplication operation:\n3 * 5 = 15\n\nThen, we add this result to 75:\n75 + 15 = 90\n\nFINAL: 90", "prediction": 90}
+{"id": "validation_0030", "completion": "44 + 76 = 120\n\nFINAL: 120", "prediction": 120}
+{"id": "validation_0031", "completion": "First, we calculate inside the parentheses:\n(36 - 15) = 21\n\nThen multiply the result by 8:\n21 * 8 = 168\n\nFINAL: 168", "prediction": 168}
+{"id": "validation_0032", "completion": "First, we calculate inside the parentheses:\n99 - 52 = 47\n\nNext, we multiply the result by 7:\n47 * 7 = 329\n\nSo, the final calculation is:\n329\n\nFINAL: 329", "prediction": 329}
+{"id": "validation_0033", "completion": "(93 - 93) * 9 = 0 * 9 = 0\n\nFINAL: 0", "prediction": 0}
+{"id": "validation_0034", "completion": "First, perform the multiplication operation:\n4 * 8 = 32\n\nThen, add the result to 68:\n68 + 32 = 100\n\nFINAL: 100", "prediction": 100}
+{"id": "validation_0035", "completion": "To calculate 32 * 2:\n1. First, perform the multiplication operation: 32 * 2 = 64.\nFINAL: 64", "prediction": 64}
+{"id": "validation_0036", "completion": "46 - 38 = 8\n\nFINAL: 8", "prediction": 8}
+{"id": "validation_0037", "completion": "33 * 9 = 297\n\nFINAL: 297", "prediction": 297}
+{"id": "validation_0038", "completion": "79 + 87 = 166\n\nFINAL: 166", "prediction": 166}
+{"id": "validation_0039", "completion": "To calculate 18 * 75 - 86 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n18 * 75 = 1350\n\nThen subtract 86 from the result:\n\n1350 - 86 = 1264\n\nSo the final calculation is 1264.\n\nFINAL: 1264", "prediction": 1264}
+{"id": "validation_0040", "completion": "To calculate 13 * 67 - 84:\nFirst, perform the multiplication: \n13 * 67 = 871\nThen subtract 84 from the result:\n871 - 84 = 787\nSo, the final answer is 787.\nFINAL: 787", "prediction": 787}
+{"id": "validation_0041", "completion": "First, we perform the multiplication operation:\n3 * 3 = 9\n\nThen, we add this result to 96:\n96 + 9 = 105\n\nSo, the final calculation is:\n96 + 3 * 3 = 105\n\nFINAL: 105", "prediction": 105}
+{"id": "validation_0042", "completion": "To calculate 16 * 61 - 38:\nFirst, perform the multiplication: \n16 * 61 = 976\nThen subtract 38 from the result:\n976 - 38 = 938\n\nFINAL: 938", "prediction": 938}
+{"id": "validation_0043", "completion": "65 + 97 = 162\n\nFINAL: 162", "prediction": 162}
+{"id": "validation_0044", "completion": "To calculate 88 * 2:\n1. First, perform the multiplication operation: 88 * 2 = 176.\nFINAL: 176", "prediction": 176}
+{"id": "validation_0045", "completion": "To calculate 11 * 49 - 65:\nFirst, perform multiplication: \n11 * 49 = 539\nThen subtract 65 from the result:\n539 - 65 = 474\n\nFINAL: 474", "prediction": 474}
+{"id": "validation_0046", "completion": "First, we perform the multiplication:\n40 * 95 = 3800\n\nThen subtract 50 from the result:\n3800 - 50 = 3750\n\nSo, the final calculation is:\n40 * 95 - 50 = 3750\n\nFINAL: 3750", "prediction": 3750}
+{"id": "validation_0047", "completion": "To calculate 43 * 8:\n43 * 8 = 344\n\nFinal: 344", "prediction": 344}
+{"id": "validation_0048", "completion": "13 * 8 = 104\n\nFINAL: 104", "prediction": 104}
+{"id": "validation_0049", "completion": "First, we perform the multiplication operation:\n5 * 9 = 45\n\nThen, we add this result to 98:\n98 + 45 = 143\n\nFINAL: 143", "prediction": 143}
+{"id": "validation_0050", "completion": "First, we perform the multiplication operation:\n5 * 8 = 40\n\nThen, we add this result to 70:\n70 + 40 = 110\n\nFINAL: 110", "prediction": 110}
+{"id": "validation_0051", "completion": "47 + 77 = 124\n\nFINAL: 124", "prediction": 124}
+{"id": "validation_0052", "completion": "57 + 69 = 126\n\nFINAL: 126", "prediction": 126}
+{"id": "validation_0053", "completion": "40 * 5 = 200\n\nFINAL: 200", "prediction": 200}
+{"id": "validation_0054", "completion": "To calculate 26 * 2:\n1. First, perform the multiplication operation: 26 * 2 = 52.\nFINAL: 52", "prediction": 52}
+{"id": "validation_0055", "completion": "First, we calculate inside the parentheses:\n(82 - 62) = 20\n\nThen multiply the result by 8:\n20 * 8 = 160\n\nFINAL: 160", "prediction": 160}
+{"id": "validation_0056", "completion": "59 - 15 = 44\n\nFINAL: 44", "prediction": 44}
+{"id": "validation_0057", "completion": "28 * 7 = 196\n\nFINAL: 196", "prediction": 196}
+{"id": "validation_0058", "completion": "To calculate 39 * 6:\n1. First, perform the multiplication: 39 * 6 = 234.\nFINAL: 234", "prediction": 234}
+{"id": "validation_0059", "completion": "First, perform the multiplication operation:\n3 * 6 = 18\n\nThen, add the result to 40:\n40 + 18 = 58\n\nFINAL: 58", "prediction": 58}
+{"id": "validation_0060", "completion": "44 * 8 = 352\n\nFinal: 352", "prediction": 352}
+{"id": "validation_0061", "completion": "First, we calculate inside the parentheses:\n(72 - 58) = 14\n\nThen multiply the result by 5:\n14 * 5 = 70\n\nFINAL: 70", "prediction": 70}
+{"id": "validation_0062", "completion": "37 + 99 = 136\n\nFINAL: 136", "prediction": 136}
+{"id": "validation_0063", "completion": "28 - 18 = 10\n\nFINAL: 10", "prediction": 10}
+{"id": "validation_0064", "completion": "To calculate 58 + 2 * 5:\n1. First, perform the multiplication operation: 2 * 5 = 10.\n2. Then, add the result to 58: 58 + 10 = 68.\n\nFinal: 68", "prediction": 68}
+{"id": "validation_0065", "completion": "To calculate 63 * 73 - 16 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n63 * 73 = 4509\n\nThen subtract 16 from the result:\n\n4509 - 16 = 4493\n\nSo the final calculation is 4493.\n\nFINAL: 4493", "prediction": 4493}
+{"id": "validation_0066", "completion": "To calculate 56 * 78 - 25 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n56 * 78 = 4368\n\nThen subtract 25 from the result:\n\n4368 - 25 = 4343\n\nSo the final calculation is 4343.\n\nFINAL: 4343", "prediction": 4343}
+{"id": "validation_0067", "completion": "First, we calculate inside the parentheses:\n84 - 11 = 73\n\nNext, we multiply the result by 4:\n73 * 4 = 292\n\nSo, the final calculation is:\n292\n\nFINAL: 292", "prediction": 292}
+{"id": "validation_0068", "completion": "First, we perform the multiplication:\n27 * 56 = 1512\n\nThen subtract 19 from the result:\n1512 - 19 = 1493\n\nSo the final calculation is:\n27 * 56 - 19 = 1493\n\nFINAL: 1493", "prediction": 1493}
+{"id": "validation_0069", "completion": "First, we calculate inside the parentheses:\n(66 - 41) = 25\n\nThen multiply the result by 5:\n25 * 5 = 125\n\nFINAL: 125", "prediction": 125}
+{"id": "validation_0070", "completion": "84 - 57 = 27\n\nFINAL: 27", "prediction": 27}
+{"id": "validation_0071", "completion": "To calculate 11 * 46 - 93:\nFirst, perform multiplication: \n11 * 46 = 506\nThen subtract 93 from the result:\n506 - 93 = 413\n\nFINAL: 413", "prediction": 413}
+{"id": "validation_0072", "completion": "31 * 9 = 279\n\nFINAL: 279", "prediction": 279}
+{"id": "validation_0073", "completion": "First, we calculate inside the parentheses:\n(77 - 60) = 17\n\nNext, we multiply the result by 9:\n17 * 9 = 153\n\nSo, the final calculation is:\n153\n\nFINAL: 153", "prediction": 153}
+{"id": "validation_0074", "completion": "60 - 38 = 22\n\nFINAL: 22", "prediction": 22}
+{"id": "validation_0075", "completion": "21 * 7 = 147\n\nFINAL: 147", "prediction": 147}
+{"id": "validation_0076", "completion": "46 - 31 = 15\n\nFINAL: 15", "prediction": 15}
+{"id": "validation_0077", "completion": "62 - 50 = 12\n\nFINAL: 12", "prediction": 12}
+{"id": "validation_0078", "completion": "First, we calculate inside the parentheses:\n75 - 54 = 21\n\nNext, we multiply the result by 2:\n21 * 2 = 42\n\nFINAL: 42", "prediction": 42}
+{"id": "validation_0079", "completion": "12 + 74 = 86\n\nFINAL: 86", "prediction": 86}
+{"id": "validation_0080", "completion": "To calculate 16 + 4 * 5:\nFirst, perform multiplication: 4 * 5 = 20\nThen, add the result to 16: 16 + 20 = 36\n\nFINAL: 36", "prediction": 36}
+{"id": "validation_0081", "completion": "70 - 68 = 2\n\nFINAL: 2", "prediction": 2}
+{"id": "validation_0082", "completion": "45 - 30 = 15\n\nFINAL: 15", "prediction": 15}
+{"id": "validation_0083", "completion": "First, we calculate 36 * 81:\n36 * 81 = 2916\n\nThen subtract 62 from the result:\n2916 - 62 = 2854\n\nSo the final calculation is:\n2854\n\nFINAL: 2854", "prediction": 2854}
+{"id": "validation_0084", "completion": "45 + 88 = 133\n\nFINAL: 133", "prediction": 133}
+{"id": "validation_0085", "completion": "17 + 67 = 84\n\nFINAL: 84", "prediction": 84}
+{"id": "validation_0086", "completion": "40 + 92 = 132\n\nFINAL: 132", "prediction": 132}
+{"id": "validation_0087", "completion": "28 + 59 = 87\n\nFINAL: 87", "prediction": 87}
+{"id": "validation_0088", "completion": "First, we perform the multiplication operation:\n2 * 9 = 18\n\nThen, we add this result to 65:\n65 + 18 = 83\n\nFinal: 83", "prediction": 83}
+{"id": "validation_0089", "completion": "97 - 40 = 57\n\nFINAL: 57", "prediction": 57}
+{"id": "validation_0090", "completion": "First, we calculate inside the parentheses:\n90 - 36 = 54\n\nNext, we multiply the result by 8:\n54 * 8 = 432\n\nSo, the final calculation is:\n(90 - 36) * 8 = 432\n\nFINAL: 432", "prediction": 432}
+{"id": "validation_0091", "completion": "43 - 39 = 4\n\nFINAL: 4", "prediction": 4}
+{"id": "validation_0092", "completion": "First, we perform the multiplication operation:\n3 * 9 = 27\n\nThen, we add this result to 90:\n90 + 27 = 117\n\nFINAL: 117", "prediction": 117}
+{"id": "validation_0093", "completion": "15 + 37 = 52\n\nFINAL: 52", "prediction": 52}
+{"id": "validation_0094", "completion": "31 + 54 = 85\n\nFINAL: 85", "prediction": 85}
+{"id": "validation_0095", "completion": "To calculate 57 * 79 - 22 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n57 * 79 = 4513\n\nThen subtract 22 from the result:\n\n4513 - 22 = 4491\n\nSo the final result is 4491.\n\nFINAL: 4491", "prediction": 4491}
+{"id": "validation_0096", "completion": "57 + 95 = 152\n\nFINAL: 152", "prediction": 152}
+{"id": "validation_0097", "completion": "First, we perform the multiplication:\n30 * 37 = 1110\n\nThen, subtract 71 from the result:\n1110 - 71 = 1039\n\nSo, the final calculation is:\n30 * 37 - 71 = 1039\n\nFINAL: 1039", "prediction": 1039}
+{"id": "validation_0098", "completion": "31 + 48 = 79\n\nFINAL: 79", "prediction": 79}
+{"id": "validation_0099", "completion": "87 + 94 = 181\n\nFINAL: 181", "prediction": 181}
+{"id": "validation_0100", "completion": "To calculate 45 * 4:\n1. First, perform the multiplication: 45 * 4 = 180.\nFINAL: 180", "prediction": 180}
+{"id": "validation_0101", "completion": "39 + 80 = 119\n\nFINAL: 119", "prediction": 119}
+{"id": "validation_0102", "completion": "To calculate 52 + 6 * 8:\n1. First, perform the multiplication operation: 6 * 8 = 48.\n2. Then, add the result to 52: 52 + 48 = 100.\n\nFinal: 100", "prediction": 100}
+{"id": "validation_0103", "completion": "First, we perform the multiplication operation:\n3 * 7 = 21\n\nThen, we add this result to 72:\n72 + 21 = 93\n\nFINAL: 93", "prediction": 93}
+{"id": "validation_0104", "completion": "First, we calculate inside the parentheses:\n(86 - 29) = 57\n\nThen multiply the result by 8:\n57 * 8 = 456\n\nFINAL: 456", "prediction": 456}
+{"id": "validation_0105", "completion": "To calculate 79 * 9:\n1. First, perform the multiplication: 79 * 9 = 693.\n2. The final result is 693.\n\nFINAL: 693", "prediction": 693}
+{"id": "validation_0106", "completion": "First, we perform the multiplication:\n21 * 62 = 1302\n\nThen subtract 88 from the result:\n1302 - 88 = 1214\n\nSo, the final calculation is:\n21 * 62 - 88 = 1214\n\nFINAL: 1214", "prediction": 1214}
+{"id": "validation_0107", "completion": "First, we calculate inside the parentheses:\n(53 - 34) = 19\n\nThen multiply the result by 8:\n19 * 8 = 152\n\nFINAL: 152", "prediction": 152}
+{"id": "validation_0108", "completion": "First, we perform the multiplication:\n78 * 97 = 7546\n\nThen subtract 68 from the result:\n7546 - 68 = 7478\n\nSo the final calculation is:\n7478\n\nFINAL: 7478", "prediction": 7478}
+{"id": "validation_0109", "completion": "First, we calculate inside the parentheses:\n(65 - 38) = 27\n\nThen multiply the result by 5:\n27 * 5 = 135\n\nFINAL: 135", "prediction": 135}
+{"id": "validation_0110", "completion": "83 - 81 = 2\n\nFINAL: 2", "prediction": 2}
+{"id": "validation_0111", "completion": "To calculate 11 * 34 - 27:\nFirst, perform multiplication: \n11 * 34 = 374\nThen subtract 27 from the result:\n374 - 27 = 347\n\nFINAL: 347", "prediction": 347}
+{"id": "validation_0112", "completion": "First, we calculate inside the parentheses:\n(65 - 20) = 45\n\nThen multiply the result by 2:\n45 * 2 = 90\n\nFINAL: 90", "prediction": 90}
+{"id": "validation_0113", "completion": "First, we calculate inside the parentheses:\n(44 - 10) = 34\n\nThen multiply the result by 6:\n34 * 6 = 204\n\nFINAL: 204", "prediction": 204}
+{"id": "validation_0114", "completion": "First, we calculate inside the parentheses:\n(65 - 45) = 20\n\nThen multiply the result by 8:\n20 * 8 = 160\n\nFINAL: 160", "prediction": 160}
+{"id": "validation_0115", "completion": "49 + 75 = 124\n\nFINAL: 124", "prediction": 124}
+{"id": "validation_0116", "completion": "First, we perform the multiplication operation:\n2 * 5 = 10\n\nThen, we add the result to 68:\n68 + 10 = 78\n\nFINAL: 78", "prediction": 78}
+{"id": "validation_0117", "completion": "First, perform the multiplication:\n3 * 7 = 21\n\nThen add the result to 94:\n94 + 21 = 115\n\nFINAL: 115", "prediction": 115}
+{"id": "validation_0118", "completion": "To calculate 51 + 5 * 8:\nFirst, perform multiplication: 5 * 8 = 40.\nThen, add the result to 51: 51 + 40 = 91.\nSo, the final answer is 91.\n\nFINAL: 91", "prediction": 91}
+{"id": "validation_0119", "completion": "First, we calculate inside the parentheses:\n(67 - 45) = 22\n\nThen multiply the result by 8:\n22 * 8 = 176\n\nFINAL: 176", "prediction": 176}
+{"id": "validation_0120", "completion": "To calculate 13 * 35 - 31:\nFirst, perform multiplication:\n13 * 35 = 455\nThen subtract 31 from the result:\n455 - 31 = 424\nFINAL: 424", "prediction": 424}
+{"id": "validation_0121", "completion": "33 + 42 = 75\n\nFINAL: 75", "prediction": 75}
+{"id": "validation_0122", "completion": "38 * 8 = 304\n\nFINAL: 304", "prediction": 304}
+{"id": "validation_0123", "completion": "To calculate 35 * 9:\n1. First, perform the multiplication: 35 * 9 = 315.\nFINAL: 315", "prediction": 315}
+{"id": "validation_0124", "completion": "First, we calculate inside the parentheses:\n(48 - 14) = 34\n\nThen multiply the result by 7:\n34 * 7 = 238\n\nFINAL: 238", "prediction": 238}
+{"id": "validation_0125", "completion": "71 - 47 = 24\n\nFINAL: 24", "prediction": 24}
+{"id": "validation_0126", "completion": "First, we perform the multiplication:\n35 * 92 = 3220\n\nThen subtract 56 from the result:\n3220 - 56 = 3164\n\nSo the final calculation is:\n3164\n\nFINAL: 3164", "prediction": 3164}
+{"id": "validation_0127", "completion": "First, we perform the multiplication:\n61 * 68 = 4108\n\nThen subtract 36 from the result:\n4108 - 36 = 4072\n\nSo the final calculation is:\n61 * 68 - 36 = 4072\n\nFINAL: 4072", "prediction": 4072}
+{"id": "validation_0128", "completion": "11 - 11 = 0\n\nFINAL: 0", "prediction": 0}
+{"id": "validation_0129", "completion": "34 + 86 = 120\n\nFINAL: 120", "prediction": 120}
+{"id": "validation_0130", "completion": "First, we perform the multiplication:\n83 * 98 = 8054\n\nThen subtract 18 from the result:\n8054 - 18 = 8036\n\nSo the final calculation is:\n83 * 98 - 18 = 8036\n\nFINAL: 8036", "prediction": 8036}
+{"id": "validation_0131", "completion": "To calculate 35 * 44 - 34:\nFirst, perform the multiplication:\n35 * 44 = 1540\nThen subtract 34 from the result:\n1540 - 34 = 1506\nSo, the final answer is 1506.\nFINAL: 1506", "prediction": 1506}
+{"id": "validation_0132", "completion": "85 + 86 = 171\n\nFINAL: 171", "prediction": 171}
+{"id": "validation_0133", "completion": "To calculate 66 * 3:\n1. First, perform the multiplication: 66 * 3 = 198.\nFINAL: 198", "prediction": 198}
+{"id": "validation_0134", "completion": "69 + 74 = 143\n\nFINAL: 143", "prediction": 143}
+{"id": "validation_0135", "completion": "To calculate 73 * 9:\n1. First, perform the multiplication: 73 * 9 = 657.\n2. The final result is 657.\n\nFINAL: 657", "prediction": 657}
+{"id": "validation_0136", "completion": "38 * 7 = 266\n\nFINAL: 266", "prediction": 266}
+{"id": "validation_0137", "completion": "To calculate 36 * 82 - 50 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n36 * 82 = 2912\n\nThen subtract 50 from the result:\n\n2912 - 50 = 2862\n\nSo the final result is 2862.\n\nFINAL: 2862", "prediction": 2862}
+{"id": "validation_0138", "completion": "81 * 5 = 405\n\nFINAL: 405", "prediction": 405}
+{"id": "validation_0139", "completion": "First, perform the multiplication:\n4 * 9 = 36\n\nThen add the result to 40:\n40 + 36 = 76\n\nFINAL: 76", "prediction": 76}
+{"id": "validation_0140", "completion": "76 - 37 = 39\n\nFINAL: 39", "prediction": 39}
+{"id": "validation_0141", "completion": "To calculate 67 * 78 - 39 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n67 * 78 = 5206\n\nThen subtract 39 from the result:\n\n5206 - 39 = 5167\n\nSo the final calculation is 5167.\n\nFINAL: 5167", "prediction": 5167}
+{"id": "validation_0142", "completion": "To calculate 59 * 6:\n1. First, perform the multiplication: 59 * 6 = 354.\n2. The final result is 354.\n\nFINAL: 354", "prediction": 354}
+{"id": "validation_0143", "completion": "To calculate 33 * 75 - 88 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n33 * 75 = 2475\n\nThen subtract 88 from the result:\n\n2475 - 88 = 2387\n\nSo the final result is 2387.\n\nFINAL: 2387", "prediction": 2387}
+{"id": "validation_0144", "completion": "First, we calculate inside the parentheses:\n99 - 62 = 37\n\nNext, we multiply the result by 3:\n37 * 3 = 111\n\nSo, the final calculation is:\n(99 - 62) * 3 = 111\n\nFINAL: 111", "prediction": 111}
+{"id": "validation_0145", "completion": "50 + 2 * 2 = 50 + 4 = 54\n\nFINAL: 54", "prediction": 54}
+{"id": "validation_0146", "completion": "To calculate 90 * 8:\n90 * 8 = 720\n\nFinal: 720", "prediction": 720}
+{"id": "validation_0147", "completion": "First, we perform the multiplication:\n5 * 6 = 30\n\nThen, we add the result to 77:\n77 + 30 = 107\n\nFINAL: 107", "prediction": 107}
+{"id": "validation_0148", "completion": "31 + 91 = 122\n\nFINAL: 122", "prediction": 122}
+{"id": "validation_0149", "completion": "First, perform the multiplication operation:\n6 * 9 = 54\n\nThen, add the result to 80:\n80 + 54 = 134\n\nFINAL: 134", "prediction": 134}
+{"id": "validation_0150", "completion": "First, we calculate inside the parentheses:\n(88 - 42) = 46\n\nThen multiply the result by 8:\n46 * 8 = 368\n\nFINAL: 368", "prediction": 368}
+{"id": "validation_0151", "completion": "First, we perform the multiplication operation:\n9 * 9 = 81\n\nThen, we add this result to 71:\n71 + 81 = 152\n\nFINAL: 152", "prediction": 152}
+{"id": "validation_0152", "completion": "49 + 95 = 144\n\nFINAL: 144", "prediction": 144}
+{"id": "validation_0153", "completion": "First, we perform the multiplication operation:\n5 * 6 = 30\n\nThen, we add the result to 27:\n27 + 30 = 57\n\nFINAL: 57", "prediction": 57}
+{"id": "validation_0154", "completion": "First, we perform the multiplication:\n49 * 50 = 2450\n\nThen subtract 73 from the result:\n2450 - 73 = 2377\n\nSo the final calculation is:\n49 * 50 - 73 = 2377\n\nFINAL: 2377", "prediction": 2377}
+{"id": "validation_0155", "completion": "First, we perform the multiplication:\n35 * 66 = 2310\n\nThen subtract 69 from the result:\n2310 - 69 = 2241\n\nSo the final calculation is:\n35 * 66 - 69 = 2241\n\nFINAL: 2241", "prediction": 2241}
+{"id": "validation_0156", "completion": "To calculate 31 * 67 - 32 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n31 * 67 = 2057\n\nThen subtract 32 from the result:\n\n2057 - 32 = 2025\n\nSo the final calculation is 2025.\n\nFINAL: 2025", "prediction": 2025}
+{"id": "validation_0157", "completion": "First, we perform the multiplication:\n47 * 76 = 3592\n\nThen subtract 57 from the result:\n3592 - 57 = 3535\n\nSo, the final calculation is:\n47 * 76 - 57 = 3535\n\nFINAL: 3535", "prediction": 3535}
+{"id": "validation_0158", "completion": "First, perform the multiplication operation:\n9 * 9 = 81\n\nThen, add the result to 81:\n81 + 81 = 162\n\nFINAL: 162", "prediction": 162}
+{"id": "validation_0159", "completion": "First, perform the multiplication operation:\n6 * 8 = 48\n\nThen, add the result to 81:\n81 + 48 = 129\n\nFINAL: 129", "prediction": 129}
+{"id": "validation_0160", "completion": "To calculate 19 * 31 - 69 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n19 * 31 = 589\n\nThen subtract 69 from the result:\n\n589 - 69 = 520\n\nSo, 19 * 31 - 69 = 520.\n\nFINAL: 520", "prediction": 520}
+{"id": "validation_0161", "completion": "To calculate 59 * 80 - 82:\nFirst, perform multiplication:\n59 * 80 = 4720\nThen subtract 82 from the result:\n4720 - 82 = 4638\nSo, the final answer is 4638.\nFINAL: 4638", "prediction": 4638}
+{"id": "validation_0162", "completion": "First, we calculate inside the parentheses:\n(88 - 58) = 30\n\nThen multiply the result by 8:\n30 * 8 = 240\n\nFINAL: 240", "prediction": 240}
+{"id": "validation_0163", "completion": "25 * 6 = 150\n\nFINAL: 150", "prediction": 150}
+{"id": "validation_0164", "completion": "54 - 10 = 44\n\nFINAL: 44", "prediction": 44}
+{"id": "validation_0165", "completion": "61 + 2 * 4 = 61 + 8 = 69\n\nFINAL: 69", "prediction": 69}
+{"id": "validation_0166", "completion": "30 + 98 = 128\n\nFINAL: 128", "prediction": 128}
+{"id": "validation_0167", "completion": "To calculate 45 * 3:\n1. First, perform the multiplication operation: 45 * 3 = 135.\nFINAL: 135", "prediction": 135}
+{"id": "validation_0168", "completion": "87 - 32 = 55\n\nFINAL: 55", "prediction": 55}
+{"id": "validation_0169", "completion": "81 - 34 = 47\n\nFINAL: 47", "prediction": 47}
+{"id": "validation_0170", "completion": "First, we calculate inside the parentheses:\n(62 - 13) = 49\n\nThen multiply the result by 7:\n49 * 7 = 343\n\nFINAL: 343", "prediction": 343}
+{"id": "validation_0171", "completion": "58 + 67 = 125\n\nFINAL: 125", "prediction": 125}
+{"id": "validation_0172", "completion": "34 * 7 = 238\n\nFINAL: 238", "prediction": 238}
+{"id": "validation_0173", "completion": "15 + 56 = 71\n\nFINAL: 71", "prediction": 71}
+{"id": "validation_0174", "completion": "To calculate 11 + 4 * 9:\nFirst, perform multiplication: 4 * 9 = 36\nThen, add the result to 11: 11 + 36 = 47\n\nFINAL: 47", "prediction": 47}
+{"id": "validation_0175", "completion": "91 * 7 = 637\n\nFINAL: 637", "prediction": 637}
+{"id": "validation_0176", "completion": "To calculate 52 + 2 * 7:\n1. First, perform the multiplication operation: 2 * 7 = 14.\n2. Then, add the result to 52: 52 + 14 = 66.\n\nFinal: 66", "prediction": 66}
+{"id": "validation_0177", "completion": "First, perform the multiplication operation:\n6 * 8 = 48\n\nThen, add the result to 49:\n49 + 48 = 97\n\nFINAL: 97", "prediction": 97}
+{"id": "validation_0178", "completion": "To calculate 17 + 5 * 8:\nFirst, perform multiplication: 5 * 8 = 40.\nThen, add the result to 17: 17 + 40 = 57.\nSo, the final answer is 57.\n\nFINAL: 57", "prediction": 57}
+{"id": "validation_0179", "completion": "First, we calculate inside the parentheses:\n(25 - 19) = 6\n\nThen multiply the result by 6:\n6 * 6 = 36\n\nFINAL: 36", "prediction": 36}
+{"id": "validation_0180", "completion": "73 - 28 = 45\n\nFINAL: 45", "prediction": 45}
+{"id": "validation_0181", "completion": "65 - 41 = 24\n\nFINAL: 24", "prediction": 24}
+{"id": "validation_0182", "completion": "61 - 18 = 43\n\nFINAL: 43", "prediction": 43}
+{"id": "validation_0183", "completion": "First, perform the multiplication operation:\n4 * 8 = 32\n\nThen, add the result to 57:\n57 + 32 = 89\n\nFINAL: 89", "prediction": 89}
+{"id": "validation_0184", "completion": "43 + 78 = 121\n\nFINAL: 121", "prediction": 121}
+{"id": "validation_0185", "completion": "48 - 16 = 32\n\nFINAL: 32", "prediction": 32}
+{"id": "validation_0186", "completion": "First, we calculate inside the parentheses:\n79 - 42 = 37\n\nNext, we multiply the result by 6:\n37 * 6 = 222\n\nSo, the final calculation is:\n(79 - 42) * 6 = 222\n\nFINAL: 222", "prediction": 222}
+{"id": "validation_0187", "completion": "To calculate 32 + 7 * 8:\n1. First, perform the multiplication operation: 7 * 8 = 56.\n2. Then, add the result to 32: 32 + 56 = 88.\n\nFinal: 88", "prediction": 88}
+{"id": "validation_0188", "completion": "First, we perform the multiplication:\n78 * 88 = 6984\n\nThen subtract 27 from the result:\n6984 - 27 = 6957\n\nSo the final calculation is:\n6957\n\nFINAL: 6957", "prediction": 6957}
+{"id": "validation_0189", "completion": "76 - 73 = 3\n\nFINAL: 3", "prediction": 3}
+{"id": "validation_0190", "completion": "17 * 5 = 85\n\nFINAL: 85", "prediction": 85}
+{"id": "validation_0191", "completion": "To calculate 56 * 9:\n1. First, perform the multiplication: 56 * 9 = 504.\nFINAL: 504", "prediction": 504}
+{"id": "validation_0192", "completion": "10 + 33 = 43\n\nFINAL: 43", "prediction": 43}
+{"id": "validation_0193", "completion": "First, we calculate inside the parentheses:\n(62 - 36) = 26\n\nThen multiply the result by 2:\n26 * 2 = 52\n\nFINAL: 52", "prediction": 52}
+{"id": "validation_0194", "completion": "36 + 2 * 8 = 36 + 16 = 52\n\nFINAL: 52", "prediction": 52}
+{"id": "validation_0195", "completion": "First, we perform the multiplication:\n79 * 97 = 7653\n\nNext, we subtract 43 from the result:\n7653 - 43 = 7610\n\nSo, the final calculation is:\n7610\n\nFINAL: 7610", "prediction": 7610}
+{"id": "validation_0196", "completion": "(86 - 86) * 6 = 0 * 6 = 0\n\nFINAL: 0", "prediction": 0}
+{"id": "validation_0197", "completion": "To calculate 31 + 6 * 9:\nFirst, perform multiplication: 6 * 9 = 54.\nThen, add the result to 31: 31 + 54 = 85.\nSo, the final answer is 85.\n\nFINAL: 85", "prediction": 85}
+{"id": "validation_0198", "completion": "First, we calculate inside the parentheses:\n(66 - 30) = 36\n\nThen multiply the result by 7:\n36 * 7 = 252\n\nFINAL: 252", "prediction": 252}
+{"id": "validation_0199", "completion": "To calculate 37 * 3:\n1. First, perform the multiplication: 37 * 3 = 111.\nFINAL: 111", "prediction": 111}
+{"id": "validation_0200", "completion": "75 - 67 = 8\n\nFINAL: 8", "prediction": 8}
+{"id": "validation_0201", "completion": "(51 - 50) * 7 = 1 * 7 = 7\n\nFINAL: 7", "prediction": 7}
+{"id": "validation_0202", "completion": "To calculate 14 * 4:\n14 * 4 = 56\n\nFinal: 56", "prediction": 56}
+{"id": "validation_0203", "completion": "79 - 32 = 47\n\nFINAL: 47", "prediction": 47}
+{"id": "validation_0204", "completion": "First, we calculate inside the parentheses:\n(52 - 25) = 27\n\nThen multiply the result by 7:\n27 * 7 = 189\n\nFINAL: 189", "prediction": 189}
+{"id": "validation_0205", "completion": "To calculate 81 * 3:\n81 * 3 = 243\n\nFinal: 243", "prediction": 243}
+{"id": "validation_0206", "completion": "69 - 50 = 19\n\nFINAL: 19", "prediction": 19}
+{"id": "validation_0207", "completion": "First, we calculate inside the parentheses:\n(56 - 26) = 30\n\nThen multiply the result by 5:\n30 * 5 = 150\n\nFINAL: 150", "prediction": 150}
+{"id": "validation_0208", "completion": "First, we perform the multiplication:\n42 * 66 = 2808\n\nThen subtract 35 from the result:\n2808 - 35 = 2773\n\nSo the final calculation is:\n42 * 66 - 35 = 2773\n\nFINAL: 2773", "prediction": 2773}
+{"id": "validation_0209", "completion": "To calculate 18 * 25 - 60 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n18 * 25 = 450\n\nThen subtract 60 from the result:\n\n450 - 60 = 390\n\nSo, 18 * 25 - 60 = 390\n\nFINAL: 390", "prediction": 390}
+{"id": "validation_0210", "completion": "64 - 44 = 20\n\nFINAL: 20", "prediction": 20}
+{"id": "validation_0211", "completion": "First, we perform the multiplication:\n48 * 64 = 3072\n\nThen subtract 67 from 3072:\n3072 - 67 = 3005\n\nSo the final result is 3005.\n\nFINAL: 3005", "prediction": 3005}
+{"id": "validation_0212", "completion": "First, we perform the multiplication:\n47 * 70 = 3290\n\nThen subtract 90 from the result:\n3290 - 90 = 3100\n\nSo, the final calculation is:\n47 * 70 - 90 = 3100\n\nFINAL: 3100", "prediction": 3100}
+{"id": "validation_0213", "completion": "61 - 31 = 30\n\nFINAL: 30", "prediction": 30}
+{"id": "validation_0214", "completion": "59 - 54 = 5\n\nFINAL: 5", "prediction": 5}
+{"id": "validation_0215", "completion": "First, we calculate inside the parentheses:\n(44 - 17) = 27\n\nThen multiply the result by 9:\n27 * 9 = 243\n\nFINAL: 243", "prediction": 243}
+{"id": "validation_0216", "completion": "First, we calculate inside the parentheses:\n(38 - 23) = 15\n\nThen multiply the result by 6:\n15 * 6 = 90\n\nFINAL: 90", "prediction": 90}
+{"id": "validation_0217", "completion": "(21 - 11) * 5 = 10 * 5 = 50\n\nFINAL: 50", "prediction": 50}
+{"id": "validation_0218", "completion": "To calculate 55 + 5 * 6:\n1. First, perform the multiplication operation: 5 * 6 = 30.\n2. Then, add the result to 55: 55 + 30 = 85.\n\nFinal: 85", "prediction": 85}
+{"id": "validation_0219", "completion": "First, perform the multiplication:\n4 * 7 = 28\n\nThen add the result to 82:\n82 + 28 = 110\n\nFINAL: 110", "prediction": 110}
+{"id": "validation_0220", "completion": "29 - 15 = 14\n\nFINAL: 14", "prediction": 14}
+{"id": "validation_0221", "completion": "First, we perform the multiplication:\n28 * 76 = 2128\n\nThen subtract 76 from the result:\n2128 - 76 = 2052\n\nSo the final calculation is:\n28 * 76 - 76 = 2052\n\nFINAL: 2052", "prediction": 2052}
+{"id": "validation_0222", "completion": "First, perform the multiplication operation:\n5 * 6 = 30\n\nThen, add the result to 21:\n21 + 30 = 51\n\nFINAL: 51", "prediction": 51}
+{"id": "validation_0223", "completion": "92 - 45 = 47\n\nFINAL: 47", "prediction": 47}
+{"id": "validation_0224", "completion": "To calculate 56 + 5 * 9:\n1. First, perform the multiplication operation: 5 * 9 = 45.\n2. Then, add the result to 56: 56 + 45 = 101.\n\nFinal: 101", "prediction": 101}
+{"id": "validation_0225", "completion": "88 - 85 = 3\n\nFINAL: 3", "prediction": 3}
+{"id": "validation_0226", "completion": "First, we calculate inside the parentheses:\n(79 - 39) = 40\n\nThen multiply the result by 6:\n40 * 6 = 240\n\nFINAL: 240", "prediction": 240}
+{"id": "validation_0227", "completion": "To calculate 17 * 74 - 81:\nFirst, perform multiplication:\n17 * 74 = 1258\nThen subtract 81 from the result:\n1258 - 81 = 1177\nSo, the final answer is 1177.\nFINAL: 1177", "prediction": 1177}
+{"id": "validation_0228", "completion": "First, we calculate inside the parentheses:\n(53 - 13) = 40\n\nThen multiply the result by 9:\n40 * 9 = 360\n\nFINAL: 360", "prediction": 360}
+{"id": "validation_0229", "completion": "96 - 91 = 5\n\nFINAL: 5", "prediction": 5}
+{"id": "validation_0230", "completion": "12 + 58 = 70\n\nFINAL: 70", "prediction": 70}
+{"id": "validation_0231", "completion": "First, we calculate inside the parentheses:\n84 - 50 = 34\n\nNext, we multiply the result by 4:\n34 * 4 = 136\n\nSo, the final calculation is:\n(84 - 50) * 4 = 136\n\nFINAL: 136", "prediction": 136}
+{"id": "validation_0232", "completion": "14 + 33 = 47\n\nFINAL: 47", "prediction": 47}
+{"id": "validation_0233", "completion": "First, we calculate inside the parentheses:\n81 - 45 = 36\n\nNext, we multiply the result by 9:\n36 * 9 = 324\n\nSo, the final calculation is:\n(81 - 45) * 9 = 324\n\nFINAL: 324", "prediction": 324}
+{"id": "validation_0234", "completion": "To calculate 15 * 15 - 63 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n15 * 15 = 225\n\nThen subtract 63 from the result:\n\n225 - 63 = 162\n\nSo, the final calculation is 162.\n\nFINAL: 162", "prediction": 162}
+{"id": "validation_0235", "completion": "First, we perform the multiplication:\n26 * 86 = 2116\n\nThen subtract 69 from the result:\n2116 - 69 = 2047\n\nSo, the final calculation is:\n26 * 86 - 69 = 2047\n\nFINAL: 2047", "prediction": 2047}
+{"id": "validation_0236", "completion": "45 - 40 = 5\n\nFINAL: 5", "prediction": 5}
+{"id": "validation_0237", "completion": "15 + 68 = 83\n\nFINAL: 83", "prediction": 83}
+{"id": "validation_0238", "completion": "First, we perform the multiplication:\n29 * 52 = 1508\n\nThen subtract 43 from the result:\n1508 - 43 = 1465\n\nSo the final calculation is:\n29 * 52 - 43 = 1465\n\nFINAL: 1465", "prediction": 1465}
+{"id": "validation_0239", "completion": "To calculate 26 * 4:\n1. First, perform the multiplication: 26 * 4 = 104.\nFINAL: 104", "prediction": 104}
+{"id": "validation_0240", "completion": "27 + 65 = 92\n\nFINAL: 92", "prediction": 92}
+{"id": "validation_0241", "completion": "First, we calculate inside the parentheses:\n81 - 62 = 19\n\nNext, we multiply the result by 2:\n19 * 2 = 38\n\nSo, the final calculation is:\n(81 - 62) * 2 = 38\n\nFINAL: 38", "prediction": 38}
+{"id": "validation_0242", "completion": "To calculate 47 * 3:\n1. First, perform the multiplication: 47 * 3 = 141.\nFINAL: 141", "prediction": 141}
+{"id": "validation_0243", "completion": "40 + 71 = 111\n\nFINAL: 111", "prediction": 111}
+{"id": "validation_0244", "completion": "First, we perform the multiplication:\n28 * 46 = 1288\n\nThen subtract 56 from the result:\n1288 - 56 = 1232\n\nSo, the final calculation is:\n28 * 46 - 56 = 1232\n\nFINAL: 1232", "prediction": 1232}
+{"id": "validation_0245", "completion": "26 + 81 = 107\n\nFINAL: 107", "prediction": 107}
+{"id": "validation_0246", "completion": "65 - 49 = 16\n\nFINAL: 16", "prediction": 16}
+{"id": "validation_0247", "completion": "To calculate 10 * 85 - 92:\nFirst, perform multiplication: \n10 * 85 = 850\nThen subtract 92 from the result:\n850 - 92 = 758\nFINAL: 758", "prediction": 758}
+{"id": "validation_0248", "completion": "First, we perform the multiplication:\n70 * 87 = 6090\n\nThen subtract 34 from the result:\n6090 - 34 = 6056\n\nSo the final calculation is:\n6056\n\nFINAL: 6056", "prediction": 6056}
+{"id": "validation_0249", "completion": "First, we calculate inside the parentheses:\n(72 - 41) = 31\n\nThen multiply the result by 5:\n31 * 5 = 155\n\nFINAL: 155", "prediction": 155}
+{"id": "validation_0250", "completion": "28 - 16 = 12\n\nFINAL: 12", "prediction": 12}
+{"id": "validation_0251", "completion": "60 - 40 = 20\n\nFINAL: 20", "prediction": 20}
+{"id": "validation_0252", "completion": "90 - 80 = 10\n\nFINAL: 10", "prediction": 10}
+{"id": "validation_0253", "completion": "32 + 4 * 7 = 32 + 28 = 60\n\nFINAL: 60", "prediction": 60}
+{"id": "validation_0254", "completion": "24 - 17 = 7\n\nFINAL: 7", "prediction": 7}
+{"id": "validation_0255", "completion": "17 - 10 = 7\n\nFINAL: 7", "prediction": 7}
+{"id": "validation_0256", "completion": "36 * 8 = 288\n\nFINAL: 288", "prediction": 288}
+{"id": "validation_0257", "completion": "29 + 49 = 78\n\nFINAL: 78", "prediction": 78}
+{"id": "validation_0258", "completion": "49 + 96 = 145\n\nFINAL: 145", "prediction": 145}
+{"id": "validation_0259", "completion": "First, we calculate inside the parentheses:\n(73 - 30) = 43\n\nThen multiply the result by 7:\n43 * 7 = 301\n\nFINAL: 301", "prediction": 301}
+{"id": "validation_0260", "completion": "To calculate 56 * 6:\n1. First, perform the multiplication: 56 * 6 = 336.\nFINAL: 336", "prediction": 336}
+{"id": "validation_0261", "completion": "35 + 4 * 9 = 35 + 36 = 71\n\nFINAL: 71", "prediction": 71}
+{"id": "validation_0262", "completion": "37 - 29 = 8\n\nFINAL: 8", "prediction": 8}
+{"id": "validation_0263", "completion": "First, we perform the multiplication:\n40 * 93 = 3720\n\nThen, subtract 15 from the result:\n3720 - 15 = 3705\n\nSo, the final calculation is:\n40 * 93 - 15 = 3705\n\nFINAL: 3705", "prediction": 3705}
+{"id": "validation_0264", "completion": "First, perform the multiplication:\n3 * 9 = 27\n\nThen add the result to 83:\n83 + 27 = 110\n\nFINAL: 110", "prediction": 110}
+{"id": "validation_0265", "completion": "First, we calculate inside the parentheses:\n(41 - 19) = 22\n\nThen multiply the result by 5:\n22 * 5 = 110\n\nFINAL: 110", "prediction": 110}
+{"id": "validation_0266", "completion": "27 * 7 = 189\n\nFINAL: 189", "prediction": 189}
+{"id": "validation_0267", "completion": "84 - 61 = 23\n\nFINAL: 23", "prediction": 23}
+{"id": "validation_0268", "completion": "First, we perform the multiplication:\n27 * 71 = 1937\n\nThen subtract 58 from the result:\n1937 - 58 = 1879\n\nSo the final calculation is:\n27 * 71 - 58 = 1879\n\nFINAL: 1879", "prediction": 1879}
+{"id": "validation_0269", "completion": "First, we calculate inside the parentheses:\n(68 - 15) = 53\n\nThen multiply the result by 5:\n53 * 5 = 265\n\nFINAL: 265", "prediction": 265}
+{"id": "validation_0270", "completion": "29 + 56 = 85\n\nFINAL: 85", "prediction": 85}
+{"id": "validation_0271", "completion": "31 + 86 = 117\n\nFINAL: 117", "prediction": 117}
+{"id": "validation_0272", "completion": "First, we calculate inside the parentheses:\n(66 - 26) = 30\n\nThen multiply the result by 8:\n30 * 8 = 240\n\nFINAL: 240", "prediction": 240}
+{"id": "validation_0273", "completion": "First, we perform the multiplication operation:\n3 * 4 = 12\n\nThen, we add the result to 25:\n25 + 12 = 37\n\nFINAL: 37", "prediction": 37}
+{"id": "validation_0274", "completion": "11 + 88 = 99\n\nFINAL: 99", "prediction": 99}
+{"id": "validation_0275", "completion": "To calculate 53 + 3 * 4:\n1. First, perform the multiplication operation: 3 * 4 = 12.\n2. Then, add the result to 53: 53 + 12 = 65.\n\nFinal: 65", "prediction": 65}
+{"id": "validation_0276", "completion": "To calculate 10 * 4:\n10 * 4 = 40\n\nFinal: 40", "prediction": 40}
+{"id": "validation_0277", "completion": "First, we calculate inside the parentheses:\n(67 - 57) = 10\n\nThen multiply the result by 8:\n10 * 8 = 80\n\nFINAL: 80", "prediction": 80}
+{"id": "validation_0278", "completion": "To calculate 61 + 3 * 4:\nFirst, perform multiplication: 3 * 4 = 12\nThen, add the result to 61: 61 + 12 = 73\nFINAL: 73", "prediction": 73}
+{"id": "validation_0279", "completion": "To calculate 59 * 72 - 55 using the standard order of operations (PEMDAS/BODMAS), we first perform the multiplication:\n\n59 * 72 = 4368\n\nThen subtract 55 from the result:\n\n4368 - 55 = 4313\n\nSo the final result is 4313.\n\nFINAL: 4313", "prediction": 4313}
+{"id": "validation_0280", "completion": "To calculate 57 + 3 * 3:\n\n1. First, perform the multiplication operation: 3 * 3 = 9.\n2. Then, add the result to 57: 57 + 9 = 66.\n\nFinal: 66", "prediction": 66}
+{"id": "validation_0281", "completion": "44 - 31 = 13\n\nFINAL: 13", "prediction": 13}
+{"id": "validation_0282", "completion": "90 - 19 = 71\n\nFINAL: 71", "prediction": 71}
+{"id": "validation_0283", "completion": "52 + 86 = 138\n\nFINAL: 138", "prediction": 138}
+{"id": "validation_0284", "completion": "First, perform the multiplication operation:\n3 * 8 = 24\n\nThen, add the result to 44:\n44 + 24 = 68\n\nFINAL: 68", "prediction": 68}
+{"id": "validation_0285", "completion": "21 + 93 = 114\n\nFINAL: 114", "prediction": 114}
+{"id": "validation_0286", "completion": "First, we perform the multiplication:\n65 * 85 = 5525\n\nThen subtract 10 from the result:\n5525 - 10 = 5515\n\nSo the final calculation is:\n65 * 85 - 10 = 5515\n\nFINAL: 5515", "prediction": 5515}
+{"id": "validation_0287", "completion": "To calculate 42 * 4:\n1. First, perform the multiplication: 42 * 4 = 168.\nFINAL: 168", "prediction": 168}
+{"id": "validation_0288", "completion": "To calculate 83 * 2:\n1. First, perform the multiplication: 83 * 2 = 166.\nFINAL: 166", "prediction": 166}
+{"id": "validation_0289", "completion": "To calculate 16 * 6:\n16 * 6 = 96\n\nFinal: 96", "prediction": 96}
+{"id": "validation_0290", "completion": "First, perform the multiplication:\n4 * 5 = 20\n\nThen, add the result to 87:\n87 + 20 = 107\n\nFINAL: 107", "prediction": 107}
+{"id": "validation_0291", "completion": "To calculate 36 * 4:\n1. First, perform the multiplication operation: 36 * 4 = 144.\nFINAL: 144", "prediction": 144}
+{"id": "validation_0292", "completion": "73 - 61 = 12\n\nFINAL: 12", "prediction": 12}
+{"id": "validation_0293", "completion": "To calculate 53 * 2:\n1. First, perform the multiplication: 53 * 2 = 106.\nFINAL: 106", "prediction": 106}
+{"id": "validation_0294", "completion": "11 + 35 = 46\n\nFINAL: 46", "prediction": 46}
+{"id": "validation_0295", "completion": "To calculate 94 * 2:\n1. First, perform the multiplication: 94 * 2 = 188.\nFINAL: 188", "prediction": 188}
+{"id": "validation_0296", "completion": "58 - 13 = 45\n\nFINAL: 45", "prediction": 45}
+{"id": "validation_0297", "completion": "83 - 65 = 18\n\nFINAL: 18", "prediction": 18}
+{"id": "validation_0298", "completion": "To calculate 72 * 6:\n1. First, perform the multiplication: 72 * 6 = 432.\nFINAL: 432", "prediction": 432}
+{"id": "validation_0299", "completion": "69 + 75 = 144\n\nFINAL: 144", "prediction": 144}
